@@ -9,9 +9,9 @@ const ALLOWED_CLIENT_IDS = new Set([
   'hihi-dich',
   'hihi-tuvung',
   'mem-ai-helper',
-  'laterano-web',
-  'laterano-addon',
-  'laterano-dich'
+  'laterani-web',
+  'laterani-addon',
+  'laterani-dich'
 ]);
 
 async function sha256(str) {
