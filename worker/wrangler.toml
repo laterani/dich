@@ -1,0 +1,9 @@
+﻿name = "dich"
+main = "worker.js"
+compatibility_date = "2026-01-26"
+
+[vars]
+AI_PROVIDER = "groq"
+
+# Khóa GROQ_API_KEY được quản lý an toàn qua Cloudflare Secrets:
+# npx wrangler secret put GROQ_API_KEY
